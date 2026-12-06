@@ -1,13 +1,29 @@
 {
-  "generated": "2026-12-05T13:39:43.855604+00:00",
+  "generated": "2026-12-06T13:52:09.324437+00:00",
   "window_days": 14,
-  "base_total": 10524,
+  "base_total": 10525,
   "assumptions": {
     "wacc": 0.09,
     "terminal_g": 0.025,
     "stage1_years": 10
   },
   "messages": [
+    {
+      "messageId": 688231,
+      "published": "2026-12-05T15:47:31.693Z",
+      "ticker": "SNM",
+      "issuer": "ShaMaran Petroleum Ltd.",
+      "title": "ShaMaran Corporate Update",
+      "url": "https://newsweb.oslobors.no/message/688231",
+      "type": "PROGRAM",
+      "source": "none",
+      "volume": null,
+      "price": null,
+      "amount": null,
+      "n_insiders": null,
+      "name": null,
+      "role": null
+    },
     {
       "messageId": 688229,
       "published": "2026-12-04T21:18:16.009Z",
