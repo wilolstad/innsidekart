@@ -1,13 +1,61 @@
 {
-  "generated": "2026-12-16T00:39:51.053857+00:00",
+  "generated": "2026-12-16T15:34:59.771398+00:00",
   "window_days": 14,
-  "base_total": 10565,
+  "base_total": 10569,
   "assumptions": {
     "wacc": 0.09,
     "terminal_g": 0.025,
     "stage1_years": 10
   },
   "messages": [
+    {
+      "messageId": 689174,
+      "published": "2026-12-16T15:30:00.000Z",
+      "ticker": "NOFIN",
+      "issuer": "Nordic Financials ASA",
+      "title": "Meldepliktig handel for primærinnsider",
+      "url": "https://newsweb.oslobors.no/message/689174",
+      "type": "KJØP",
+      "source": "pdf",
+      "volume": 50000,
+      "price": null,
+      "amount": null,
+      "n_insiders": 1,
+      "name": "Svend Egil Larsen",
+      "role": "Innsider"
+    },
+    {
+      "messageId": 689159,
+      "published": "2026-12-16T13:40:08.499Z",
+      "ticker": "B2I",
+      "issuer": "B2 Impact ASA",
+      "title": "B2 Impact ASA: Exercise of Employee Share Options",
+      "url": "https://newsweb.oslobors.no/message/689159",
+      "type": "PROGRAM",
+      "source": "pdf",
+      "volume": 366666,
+      "price": null,
+      "amount": null,
+      "n_insiders": 1,
+      "name": "Adam Parfiniewicz",
+      "role": "Innsider"
+    },
+    {
+      "messageId": 689151,
+      "published": "2026-12-16T13:11:05.219Z",
+      "ticker": "PROT",
+      "issuer": "Protector Forsikring ASA",
+      "title": "Mandatory notification of trade - Protector Forsikring ASA",
+      "url": "https://newsweb.oslobors.no/message/689151",
+      "type": "SALG",
+      "source": "pdf",
+      "volume": 9653,
+      "price": null,
+      "amount": null,
+      "n_insiders": 1,
+      "name": "Fredrik Landelius",
+      "role": "Innsider"
+    },
     {
       "messageId": 689078,
       "published": "2026-12-15T22:42:59.516Z",
@@ -781,13 +829,13 @@
     "PROT": {
       "issuer": "Protector Forsikring ASA",
       "n_buy": 4,
-      "n_sell": 0,
+      "n_sell": 1,
       "n_program": 0,
       "n_unknown": 0,
       "buy_amount": 0.0,
       "buy_vol_noamt": 270837,
       "sell_amount": 0.0,
-      "sell_vol_noamt": 0,
+      "sell_vol_noamt": 9653,
       "buyers": [
         "Du har ikke lagt inn informasjon her"
       ],
@@ -800,11 +848,11 @@
       "cluster": true,
       "top_role": null,
       "name": "Protector Forsikring ASA",
-      "price": 523.0,
+      "price": 515.0,
       "currency": "NOK",
       "sector": "Financial Services",
-      "market_cap": 43050651648,
-      "ev": 18762651904,
+      "market_cap": 42392133632,
+      "ev": 18104133888,
       "fcf": 1150499968,
       "hist_fcf_growth": null,
       "implied_growth": null
@@ -839,6 +887,35 @@
       "hist_fcf_growth": null,
       "implied_growth": null
     },
+    "NOFIN": {
+      "issuer": "Nordic Financials ASA",
+      "n_buy": 2,
+      "n_sell": 0,
+      "n_program": 0,
+      "n_unknown": 0,
+      "buy_amount": 0.0,
+      "buy_vol_noamt": 62620,
+      "sell_amount": 0.0,
+      "sell_vol_noamt": 0,
+      "buyers": [
+        "Svend Egil Larsen"
+      ],
+      "roles": [
+        "Innsider",
+        "Innsider"
+      ],
+      "cluster": true,
+      "top_role": null,
+      "name": "Nordic Financials ASA",
+      "price": 1.17,
+      "currency": "NOK",
+      "sector": "Financial Services",
+      "market_cap": 23042038,
+      "ev": 3723038,
+      "fcf": 2179875,
+      "hist_fcf_growth": null,
+      "implied_growth": null
+    },
     "YAR": {
       "issuer": "Yara International ASA",
       "n_buy": 1,
@@ -856,14 +933,14 @@
       "cluster": false,
       "top_role": null,
       "name": "Yara International ASA",
-      "price": 383.7,
+      "price": 388.3,
       "currency": "NOK",
       "sector": "Basic Materials",
-      "market_cap": 97715511296,
-      "ev": 100672511360,
+      "market_cap": 98886975488,
+      "ev": 101843975552,
       "fcf": 2223624960,
       "hist_fcf_growth": -0.1326252888683518,
-      "implied_growth": 0.16474533081054688
+      "implied_growth": 0.166290283203125
     },
     "MING": {
       "issuer": "SpareBank 1 SMN",
@@ -880,40 +957,12 @@
       "cluster": false,
       "top_role": null,
       "name": "SpareBank 1 SMN",
-      "price": 216.05,
+      "price": 215.2,
       "currency": "NOK",
       "sector": "Financial Services",
-      "market_cap": 31157452800,
-      "ev": 75722452992,
+      "market_cap": 31034869760,
+      "ev": 75599869952,
       "fcf": 9902000000.0,
-      "hist_fcf_growth": null,
-      "implied_growth": null
-    },
-    "NOFIN": {
-      "issuer": "Nordic Financials ASA",
-      "n_buy": 1,
-      "n_sell": 0,
-      "n_program": 0,
-      "n_unknown": 0,
-      "buy_amount": 0.0,
-      "buy_vol_noamt": 12620,
-      "sell_amount": 0.0,
-      "sell_vol_noamt": 0,
-      "buyers": [
-        "Svend Egil Larsen"
-      ],
-      "roles": [
-        "Innsider"
-      ],
-      "cluster": false,
-      "top_role": null,
-      "name": "Nordic Financials ASA",
-      "price": 1.2,
-      "currency": "NOK",
-      "sector": "Financial Services",
-      "market_cap": 23632860,
-      "ev": 4313860,
-      "fcf": 2179875,
       "hist_fcf_growth": null,
       "implied_growth": null
     },
@@ -980,14 +1029,14 @@
       "cluster": false,
       "top_role": null,
       "name": "Moreld ASA",
-      "price": 30.0,
+      "price": 29.9,
       "currency": "NOK",
       "sector": "Energy",
-      "market_cap": 5293395968,
-      "ev": 6984548096,
+      "market_cap": 5273303552,
+      "ev": 6964455680,
       "fcf": 943842496,
       "hist_fcf_growth": 103.09845246149459,
-      "implied_growth": -0.07830429077148438
+      "implied_growth": -0.07871246337890625
     },
     "BEWI": {
       "issuer": "BEWi ASA",
@@ -1004,14 +1053,14 @@
       "cluster": false,
       "top_role": null,
       "name": "BEWI ASA",
-      "price": 18.34,
+      "price": 18.1,
       "currency": "NOK",
       "sector": "Consumer Cyclical",
-      "market_cap": 4337818624,
-      "ev": 4737418624,
+      "market_cap": 4281053440,
+      "ev": 4680653440,
       "fcf": 62562500,
       "hist_fcf_growth": null,
-      "implied_growth": 0.23421096801757812
+      "implied_growth": 0.23256301879882812
     },
     "MAS": {
       "issuer": "Måsøval AS",
